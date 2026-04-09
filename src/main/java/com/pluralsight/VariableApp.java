@@ -23,6 +23,5 @@ public class VariableApp {
         } else {
             System.out.println("It is not raining.");
         }
-        System.out.println("The answer is ");
     }
 }
